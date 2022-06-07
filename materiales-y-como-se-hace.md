@@ -14,3 +14,6 @@ COMO SE HACE.
 
 ![silla_carton](https://user-images.githubusercontent.com/101755433/172458723-07e36468-fbbe-453c-aa33-c7d8078b511e.jpg)
 
+
+![mesa-carton](https://user-images.githubusercontent.com/101755433/172459519-58228be9-2f28-4bb3-913d-fa27d5499e17.jpg)
+
